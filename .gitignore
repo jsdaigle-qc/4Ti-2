@@ -1,0 +1,8 @@
+# Produits de construction
+build/
+terminal/ecran-depressif
+*.dmg
+*.zip
+
+# macOS
+.DS_Store

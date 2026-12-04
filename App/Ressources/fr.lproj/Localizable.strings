@@ -1,0 +1,106 @@
+/* App */
+"About 4Ti-2" = "À propos de 4Ti-2";
+"Quit" = "Quitter";
+"On" = "Activée";
+"Screen at %lld° · ready to sigh" = "Écran à %lld° · prête à soupirer";
+"Paused. Finally some rest." = "En pause. Enfin du repos.";
+"No lid angle sensor on this Mac." = "Ce Mac n'a pas de capteur d'angle d'écran.";
+
+/* Personnalités */
+"Personality" = "Personnalité";
+"Depressed" = "Déprimée";
+"Happy" = "Heureuse";
+"Moody" = "Lunatique";
+"Sighs wearily whenever you move it." = "Soupire de lassitude chaque fois qu'on la bouge.";
+"Delighted to be of service, opening or closing." = "Ravie de rendre service, qu'on l'ouvre ou qu'on la ferme.";
+"Sad when you close it, happy when you open it." = "Triste quand on la ferme, ravie quand on l'ouvre.";
+"“Closed again. Thrilling.”" = "« Encore fermée. Passionnant. »";
+"“Thank you for closing me! Truly!”" = "« Merci de m'avoir fermée ! Vraiment ! »";
+"“Leaving already? …Oh, you’re back!”" = "« Vous partez déjà ? … Ah, vous revoilà ! »";
+
+/* Sons */
+"Sigh" = "Soupir";
+"When closing" = "En fermant";
+"When opening" = "En ouvrant";
+"Listen" = "Écouter";
+"Weary sigh" = "Soupir las";
+"Long existential sigh" = "Long soupir existentiel";
+"Annoyed huff" = "Soupir agacé";
+"Robot moan" = "Gémissement de robot";
+"Sad trombone" = "Trombone triste";
+"Contented ahhh" = "Ahhh satisfait";
+"Happy little sigh" = "Petit soupir content";
+"Cheerful hum" = "Fredonnement joyeux";
+"Delighted chime" = "Carillon ravi";
+
+/* Familles de sons */
+"Real voices" = "Vraies voix";
+"Synthesized" = "Synthétisés";
+"Yawns" = "Bâillements";
+
+/* Sons de Freesound (CC0) */
+"Wistful sigh" = "Soupir nostalgique";
+"Sad sigh" = "Soupir triste";
+"Tired sigh" = "Soupir fatigué";
+"Exhausted sigh" = "Soupir épuisé";
+"Cartoon sigh" = "Soupir de dessin animé";
+"Zombie sigh" = "Soupir de zombie";
+"Robot sigh" = "Soupir de robot";
+"Bored yawn" = "Bâillement d'ennui";
+"Tired yawn" = "Bâillement fatigué";
+"Bedtime yawn" = "Bâillement du soir";
+"Sleepy yawn" = "Bâillement endormi";
+"Dog yawn" = "Bâillement de chien";
+"Contented sigh" = "Soupir de contentement";
+"Peaceful sigh" = "Soupir paisible";
+"Relieved ahhh" = "Ahhh soulagé";
+"Relieved sigh" = "Soupir de soulagement";
+
+/* Quand l'écran descend */
+"When the screen goes down" = "Quand l'écran descend";
+"Lower the music" = "Baisser la musique";
+"Spotify and Music" = "Spotify et Musique";
+"Lower the brightness" = "Baisser la luminosité";
+"Mac screen" = "Écran du Mac";
+"Sigh when the screen goes below" = "Soupirer quand l'écran passe sous";
+"Early" = "Tôt";
+"Late" = "Tard";
+"Open at login" = "Ouvrir au démarrage";
+
+/* Messages */
+"macOS won't let me control %@. Allow it in System Settings › Privacy & Security › Automation." = "macOS refuse que je contrôle %@. Autorise-le dans Réglages Système › Confidentialité et sécurité › Automatisation.";
+"Couldn't change the login setting: %@" = "Impossible de modifier l'ouverture au démarrage : %@";
+"A homage to The Hitchhiker's Guide to the Galaxy by Douglas Adams, where doors sigh every time they open and close." = "Un hommage au Guide du voyageur galactique de Douglas Adams, où les portes soupirent chaque fois qu'elles s'ouvrent et se ferment.";
+
+/* Fond d'écran vivant */
+"Live wallpaper" = "Fond d'écran vivant";
+"Other color" = "Autre couleur";
+"Blinks" = "Cligne des yeux";
+"Sky" = "Ciel";
+"Lavender" = "Lavande";
+"Peach" = "Pêche";
+"Mint" = "Menthe";
+"Lemon" = "Citron";
+"Gray" = "Gris";
+"Eyes on the desktop" = "Des yeux sur le bureau";
+"Follows the mouse" = "Suit la souris";
+"Closes its eyes" = "Ferme les yeux";
+"Falls asleep" = "S'endort";
+"Whistles" = "Siffle";
+"Mouth" = "Bouche";
+"Eyebrows" = "Sourcils";
+"Sighs" = "Soupirs";
+"Import a sound…" = "Importer un son…";
+"Choose a short sound (a sigh, a yawn…)" = "Choisis un son court (un soupir, un bâillement…)";
+"Couldn't import this sound: %@" = "Impossible d'importer ce son : %@";
+"macOS can't read this audio file." = "macOS ne sait pas lire ce fichier audio.";
+"This sound is silent." = "Ce son est silencieux.";
+"Lower the sound" = "Baisser le son";
+"All of the Mac's sound" = "Tout le son du Mac";
+"Screen" = "Écran";
+"Night" = "Nuit";
+"Charcoal" = "Charbon";
+"Deep purple" = "Violet profond";
+"Retro green" = "Vert rétro";
+"Any color…" = "N'importe quelle couleur…";
+"Designed by %@" = "Conçu par %@";
