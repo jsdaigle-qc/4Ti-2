@@ -95,3 +95,9 @@ Pour préparer un son à la main (même recette que le bouton Importer) : `pytho
 - Pour que le soupir s'entende quand l'écran se ferme, l'app retarde la mise en veille de 3 secondes au plus.
 - Les réglages sont dans les préférences macOS de l'app ; les sons importés dans `~/Library/Application Support/4Ti-2/`. Les sons importés sont lus sur 30 secondes au plus.
 - L'app est signée avec le *hardened runtime* d'Apple, mais pas encore notarisée (il faut un compte Apple Developer).
+
+## Licence
+
+Le code de 4Ti-2 est sous licence [MIT](LICENSE) © 2026 Jean-Sébastien Daigle : tu peux l'utiliser, le modifier et le redistribuer librement, en gardant la mention de copyright.
+
+Les sons de Freesound sont dans le domaine public (CC0) ; leurs auteurs sont listés dans [sons/CREDITS.md](sons/CREDITS.md). Les sons synthétisés sont générés par `sons/generer_soupirs.py` et suivent la licence MIT.
